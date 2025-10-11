@@ -49,7 +49,11 @@ class CashierDict:
                     print(f"{count} note(s) of {note}")
                 else:
                     print(f"{count} coin(s) of {note}")
+    def new_dict(self):
+        return {note: count for note, count in self._rupees.items() if count > 0}
+
     def __str__(self):
         return f"Amount Charged: {self.amount_charged}, Amount Paid: {self.amount_paid}"
 #instead of appending tuples to a list, we update each note’s count directly in the dictionary.
+
 #more structured and efficient for lookups and updates or later access.
