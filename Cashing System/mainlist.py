@@ -9,7 +9,11 @@ def main():
         cashier.calculate_change()
         cashier.display_change()
         
+        print("\nChange Breakdown (List form):")
+        print(cashier.change_breakdown)
+        #for raw list format
     except (ValueError, TypeError) as e:
         print(f"Error: {e}")
 if __name__ == "__main__":
+
     main()
