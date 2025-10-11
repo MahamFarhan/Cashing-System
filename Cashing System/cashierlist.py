@@ -42,7 +42,7 @@ class Cashierlist:
                 change -= count * note
 
     def display_change(self):
-        print("Change Breakdown (List form):")
+        print("Change Breakdown Formatted (List form):")
         for note, count in self.change_breakdown:
          if count > 0:
             if note >= 10:
@@ -50,4 +50,5 @@ class Cashierlist:
             else:
                 print(f"{count} coin(s) of {note}")
             
+
    
