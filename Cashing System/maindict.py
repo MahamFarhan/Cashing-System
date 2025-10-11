@@ -8,7 +8,12 @@ def main():
         print("Change Breakdown:")
         cashier.calculate_change()
         cashier.display_change()
+        
+        print("\nChange Breakdown (Dictionary form):")
+        print(cashier.new_dict())
+
     except (ValueError, TypeError) as e:
         print(f"Error: {e}")
 if __name__ == "__main__":
+
     main()
